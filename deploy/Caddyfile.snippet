@@ -1,0 +1,16 @@
+	# Job Card (Compass workshop): https://jobcard.example.com/jobcard/  (/opt/jobcard)
+	# The API keeps its /api path, so only the /jobcard prefix is stripped for it. The web portal
+	# is built with that prefix as its base path and the photo files are served under it, so those
+	# requests are passed through unchanged.
+	handle /jobcard/api/* {
+		uri strip_prefix /jobcard
+		encode zstd gzip
+		reverse_proxy jobcard-api:8080
+	}
+
+	redir /jobcard /jobcard/ 308
+	@jobcard path /jobcard/*
+	handle @jobcard {
+		reverse_proxy jobcard-web:80
+	}
+

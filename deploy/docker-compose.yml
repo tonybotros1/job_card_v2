@@ -1,0 +1,86 @@
+# Job Card (Compass workshop). Lives in /opt/jobcard on the server (visible in Dockge).
+# Reached through the existing Caddy container on the shared "web" network at
+# https://jobcard.example.com/jobcard/ (see deploy/Caddyfile.snippet).
+#
+#   api     the Node.js API: cards, sign-in, uploads, live updates
+#   sync    until the switch: the automatic copy from the old app
+#   web     nginx: the web portal and every photo file, served straight from disk
+#   backup  a nightly copy of the database
+services:
+  api:
+    build: ./server
+    image: jobcard-api:latest
+    container_name: jobcard-api
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data/files:/data/files
+      - ./migration:/migration:ro
+      # Key of the service account that sends push notifications (never in git).
+      - ./secrets:/secrets:ro
+    networks:
+      - web
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "5"
+
+  # Until the switch: copies new, changed, finished and deleted cards (and their
+  # photos) from the old app every few minutes. Remove this service after the switch.
+  sync:
+    image: jobcard-api:latest
+    container_name: jobcard-sync
+    restart: unless-stopped
+    env_file: .env
+    command: ["node", "dist/scripts/sync-legacy.js"]
+    healthcheck:
+      disable: true
+    volumes:
+      - ./data/files:/data/files
+      - ./migration:/migration:ro
+      - ./secrets:/secrets:ro
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "3"
+
+  web:
+    image: nginx:1.29-alpine
+    container_name: jobcard-web
+    restart: unless-stopped
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./web:/usr/share/nginx/html/jobcard:ro
+      - ./data/files:/data/files:ro
+    networks:
+      - web
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # A copy of the database every night, kept for 30 days in ./backups.
+  backup:
+    image: mongo:8
+    container_name: jobcard-backup
+    restart: unless-stopped
+    user: "1000:1000"
+    env_file: .env
+    environment:
+      HOME: /tmp
+    volumes:
+      - ./backups:/backups
+      - ./backup.sh:/backup.sh:ro
+    entrypoint: ["/bin/sh", "/backup.sh"]
+    logging:
+      driver: json-file
+      options:
+        max-size: "1m"
+        max-file: "2"
+
+networks:
+  web:
+    external: true

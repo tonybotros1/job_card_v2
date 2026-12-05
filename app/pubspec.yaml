@@ -1,0 +1,72 @@
+name: job_card
+description: Job Card for Compass Automatic Gear - phone app and web portal.
+publish_to: 'none'
+version: 2.0.0+8
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+
+  # State and navigation
+  get: ^4.6.6
+
+  # Server
+  http: ^1.1.0
+  http_parser: ^4.0.2
+  web_socket_channel: ^3.0.1
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.3
+  path_provider: ^2.1.4
+  # The browser's notification and sound functions, for the web portal
+  web: ^1.1.0
+
+  # Push notifications on the phone (Firebase Cloud Messaging only; no other Firebase service)
+  firebase_core: ^3.8.0
+  firebase_messaging: ^15.1.5
+
+  # Pictures and video
+  cached_network_image: ^3.3.1
+  flutter_cache_manager: ^3.3.1
+  image_picker: ^1.0.4
+  flutter_image_compress: ^2.5.1
+  photo_view: ^0.15.0
+  video_player: ^2.7.2
+  signature: ^5.4.0
+
+  # Reading plate, chassis number and mileage from a photo, on the phone
+  google_mlkit_text_recognition: ^0.15.0
+
+  # Interface
+  google_fonts: ^6.3.0
+  intl: ^0.19.0
+  flutter_typeahead: ^5.2.0
+  persistent_bottom_nav_bar: ^6.2.1
+  share_plus: ^10.0.2
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.0
+  flutter_lints: ^5.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/COMPASS_LOGO.jpg"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/COMPASS_LOGO.jpg"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/vehicles.json
+    - assets/carColors.txt
+    - assets/COMPASS_LOGO.jpg
+    - assets/logo2.png

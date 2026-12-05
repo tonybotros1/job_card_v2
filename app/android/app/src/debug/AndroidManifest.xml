@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Debug builds only: Flutter's tools need the network, and a development
+         API on this computer is reached over plain HTTP (http://10.0.2.2:8787).
+         Release builds talk to the server over HTTPS only. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application android:usesCleartextTraffic="true" />
+</manifest>

@@ -1,0 +1,14 @@
+# secrets and local state
+.env
+.env.*
+!.env.example
+*.local.md
+node_modules/
+dist/
+/server/data/
+*.log
+.DS_Store
+migration-data/
+
+# keys the server needs (push notifications)
+secrets/

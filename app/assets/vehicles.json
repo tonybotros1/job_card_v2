@@ -1,0 +1,192 @@
+{
+  "Acura": {"ILX": [], "MDX": [], "RDX": [], "TL": [], "TLX": [], "NSX": []},
+  "Alfa Romeo": {"Giulia": ["Super", "Veloce", "Quadrifoglio"], "Giulietta": ["Veloce", "Quadrifoglio Verde"], "Stelvio": ["Super", "Veloce", "Quadrifoglio"], "Tonale": [], "4C": [], "MiTo": []},
+  "Aston Martin": {"DB9": [], "DB11": ["V8", "V12", "AMR"], "DB12": [], "DBS": ["Superleggera"], "DBX": ["707"], "Rapide": ["S"], "Vanquish": ["S"], "Vantage": ["V8", "V12", "S", "F1 Edition"]},
+  "Audi": {
+    "A1": [], "A3": ["30 TFSI", "35 TFSI", "40 TFSI", "S line"], "A4": ["35 TFSI", "40 TFSI", "45 TFSI", "S line"], "A5": ["40 TFSI", "45 TFSI", "S line"],
+    "A6": ["35 FSI", "40 TFSI", "45 TFSI", "50 TFSI", "55 TFSI", "S line"], "A7": ["45 TFSI", "50 TFSI", "55 TFSI", "S line"], "A8": ["L", "50 TFSI", "55 TFSI", "60 TFSI", "W12"],
+    "Q2": [], "Q3": ["35 TFSI", "40 TFSI", "S line"], "Q5": ["40 TFSI", "45 TFSI", "S line"], "Q7": ["45 TFSI", "55 TFSI", "S line"], "Q8": ["55 TFSI", "S line"],
+    "TT": ["S", "RS"], "R8": ["V8", "V10", "V10 Plus", "Spyder"], "S3": [], "S4": [], "S5": [], "S6": [], "S7": [], "S8": [], "SQ5": [], "SQ7": [], "SQ8": [],
+    "RS 3": [], "RS 4": [], "RS 5": [], "RS 6": [], "RS 7": [], "RS Q3": [], "RS Q8": [], "e-tron": ["GT", "RS GT"], "Q4 e-tron": [], "Q8 e-tron": []
+  },
+  "BAIC": {"BJ40": [], "X35": [], "X55": [], "X7": []},
+  "Bentley": {"Bentayga": ["V8", "W12", "Speed", "S"], "Continental": ["GT", "GT Speed", "GTC", "Flying Spur", "Supersports"], "Flying Spur": ["V8", "W12", "Speed"], "Mulsanne": ["Speed"], "Arnage": []},
+  "BMW": {
+    "1 Series": ["116i", "118i", "120i", "125i", "M135i"], "2 Series": ["218i", "220i", "225i", "230i", "M235i", "M240i"],
+    "3 Series": ["316i", "318i", "320i", "325i", "328i", "330i", "335i", "340i", "M340i"], "4 Series": ["420i", "428i", "430i", "435i", "440i", "M440i"],
+    "5 Series": ["520i", "523i", "525i", "528i", "530i", "535i", "540i", "550i", "M550i"], "6 Series": ["630i", "640i", "650i"],
+    "7 Series": ["730i", "730Li", "740i", "740Li", "750i", "750Li", "760i", "760Li", "M760Li"], "8 Series": ["840i", "850i", "M850i"],
+    "X1": ["sDrive18i", "sDrive20i", "xDrive20i", "xDrive25i"], "X2": ["sDrive20i", "M35i"], "X3": ["xDrive20i", "xDrive28i", "xDrive30i", "xDrive35i", "M40i"],
+    "X4": ["xDrive20i", "xDrive28i", "xDrive30i", "xDrive35i", "M40i"], "X5": ["xDrive35i", "xDrive40i", "xDrive50i", "M50i", "M60i"],
+    "X6": ["xDrive35i", "xDrive40i", "xDrive50i", "M50i", "M60i"], "X7": ["xDrive40i", "xDrive50i", "M50i", "M60i"], "XM": [],
+    "Z4": ["sDrive20i", "sDrive30i", "sDrive35i", "M40i"], "M2": ["Competition", "CS"], "M3": ["Competition", "CS"], "M4": ["Competition", "CS", "CSL"],
+    "M5": ["Competition", "CS"], "M6": ["Competition"], "M8": ["Competition"], "X3 M": ["Competition"], "X4 M": ["Competition"], "X5 M": ["Competition"], "X6 M": ["Competition"],
+    "i3": [], "i4": [], "i5": [], "i7": [], "i8": [], "iX": [], "Alpina B7": []
+  },
+  "Buick": {"Enclave": [], "Encore": [], "Envision": [], "LaCrosse": [], "Regal": [], "Verano": []},
+  "Bugatti": {"Chiron": [], "Veyron": []},
+  "BYD": {"Atto 3": [], "Han": [], "Seal": [], "Song Plus": [], "Qin Plus": [], "F3": []},
+  "Cadillac": {
+    "ATS": ["Luxury", "Performance", "Premium", "V"], "ATS4": [], "CT4": ["Luxury", "Premium Luxury", "Sport", "V", "V Blackwing"], "CT5": ["Luxury", "Premium Luxury", "Sport", "V", "V Blackwing"],
+    "CT6": ["Luxury", "Premium Luxury", "Platinum"], "CTS": ["Luxury", "Performance", "Premium", "V"], "DTS": [], "STS": [], "XTS": ["Luxury", "Premium", "Platinum"], "XTS4": [],
+    "Escalade": ["Luxury", "Premium Luxury", "Sport", "Platinum", "Sport Platinum", "ESV", "V"], "SRX": ["Luxury", "Performance", "Premium"], "SRX4": [],
+    "XT4": ["Luxury", "Premium Luxury", "Sport"], "XT5": ["Luxury", "Premium Luxury", "Sport", "Platinum"], "XT6": ["Luxury", "Premium Luxury", "Sport"], "Lyriq": []
+  },
+  "Changan": {"Alsvin": [], "CS35": ["Plus"], "CS55": ["Plus"], "CS75": ["Plus"], "CS85": [], "CS95": [], "Eado": ["Plus"], "UNI-K": [], "UNI-T": [], "UNI-V": []},
+  "Chery": {"Arrizo 5": [], "Arrizo 6": [], "Arrizo 8": [], "Tiggo 2": ["Pro"], "Tiggo 4": ["Pro"], "Tiggo 7": ["Pro", "Pro Max"], "Tiggo 8": ["Pro", "Pro Max"]},
+  "Chevrolet": {
+    "Avalanche": ["LS", "LT", "LTZ", "Z71"], "Aveo": ["LS", "LT"], "Blazer": ["LT", "RS", "Premier"], "C10": [], "Camaro": ["LS", "LT", "RS", "SS", "ZL1", "Z/28"],
+    "Caprice": ["LS", "LTZ", "SS", "Royale"], "Captiva": ["LS", "LT", "LTZ", "Premier"], "Colorado": ["LT", "Z71", "ZR2"], "Corvette": ["Stingray", "Grand Sport", "Z06", "ZR1", "E-Ray"],
+    "Cruze": ["LS", "LT", "LTZ", "Premier"], "Epica": [], "Equinox": ["LS", "LT", "RS", "Premier"], "Express": [], "Groove": ["LS", "LT", "Premier"], "Impala": ["LS", "LT", "LTZ", "Premier", "SS"],
+    "Lumina": ["LS", "LTZ", "S", "SS"], "Malibu": ["LS", "LT", "LTZ", "RS", "Premier"], "Optra": [], "Savana": [], "Silverado": ["WT", "Custom", "LT", "RST", "LTZ", "Z71", "Trail Boss", "High Country", "ZR2"],
+    "Silverado 2500HD": ["WT", "LT", "LTZ", "High Country"], "Silverado 3500HD": ["WT", "LT", "LTZ", "High Country"], "Sonic": ["LS", "LT", "LTZ", "RS"], "Spark": ["LS", "LT"],
+    "Suburban": ["LS", "LT", "LTZ", "RST", "Z71", "Premier", "High Country"], "Tahoe": ["LS", "LT", "LTZ", "RST", "Z71", "Premier", "High Country"],
+    "Trailblazer": ["LS", "LT", "LTZ", "RS", "Activ", "SS"], "Traverse": ["LS", "LT", "LTZ", "RS", "Premier", "High Country"], "Trax": ["LS", "LT", "LTZ", "RS", "Activ", "Premier"], "Bolt": []
+  },
+  "Chrysler": {"200": [], "300": ["Touring", "Limited", "S", "C", "SRT"], "300C": ["SRT"], "300M": [], "Pacifica": [], "PT Cruiser": [], "Sebring": [], "Town & Country": [], "Voyager": []},
+  "Citroen": {"C3": [], "C4": [], "C5": [], "C5 Aircross": [], "Berlingo": []},
+  "Daihatsu": {"Sirion": [], "Terios": [], "Gran Max": []},
+  "Dodge": {
+    "Challenger": ["SXT", "GT", "R/T", "R/T Scat Pack", "SRT", "SRT 392", "SRT Hellcat", "SRT Hellcat Redeye", "SRT Demon"],
+    "Charger": ["SE", "SXT", "GT", "R/T", "R/T Scat Pack", "SRT", "SRT 392", "SRT Hellcat", "SRT Hellcat Redeye"],
+    "Durango": ["SXT", "GT", "Citadel", "R/T", "SRT", "SRT Hellcat"], "Ram": ["ST", "SLT", "Big Horn", "Laramie", "Rebel", "Limited", "Longhorn", "TRX"],
+    "Ram 1500": ["ST", "SLT", "Big Horn", "Laramie", "Rebel", "Limited", "Longhorn", "TRX"], "Ram 2500": ["ST", "SLT", "Laramie", "Power Wagon", "Limited"], "Ram 3500": [],
+    "Caliber": [], "Caravan": [], "Grand Caravan": [], "Dart": [], "Journey": [], "Neon": [], "Nitro": [], "Viper": []
+  },
+  "Dongfeng": {"AX7": [], "T5 Evo": [], "Shine": [], "Mage": []},
+  "Exeed": {"LX": [], "RX": [], "TXL": [], "VX": []},
+  "Ferrari": {"296 GTB": [], "355": ["F1 Spider", "GTS", "Berlinetta"], "360": ["Modena", "Spider"], "430": ["Scuderia", "Spider"], "458": ["Italia", "Spider", "Speciale"], "488": ["GTB", "Spider", "Pista"],
+    "812": ["Superfast", "GTS"], "California": ["T"], "F12": ["Berlinetta"], "F8": ["Tributo", "Spider"], "FF": [], "GTC4Lusso": [], "Portofino": ["M"], "Purosangue": [], "Roma": [], "SF90": ["Stradale", "Spider"]},
+  "Fiat": {"500": ["Abarth", "Lounge", "Sport"], "500X": [], "695": ["Abarth"], "Punto": [], "Tipo": [], "Doblo": [], "Ducato": []},
+  "Ford": {
+    "Bronco": ["Base", "Big Bend", "Black Diamond", "Outer Banks", "Badlands", "Wildtrak", "Raptor"], "Bronco Sport": [], "Crown Victoria": [], "EcoSport": ["Ambiente", "Trend", "Titanium"],
+    "Edge": ["SE", "SEL", "ST", "ST-Line", "Titanium", "Sport"], "Escape": ["S", "SE", "SEL", "Titanium"], "Everest": ["Ambiente", "Trend", "Titanium"], "Excursion": [],
+    "Expedition": ["XL", "XLT", "Limited", "King Ranch", "Platinum", "Timberline", "EL", "Max"], "Explorer": ["Base", "XLT", "Limited", "Sport", "ST", "ST-Line", "Platinum", "Timberline"],
+    "F-150": ["XL", "XLT", "Lariat", "King Ranch", "Platinum", "Limited", "Tremor", "Raptor", "Raptor R", "Shelby", "Platinum Hybrid", "Lightning"],
+    "F-250": ["XL", "XLT", "Lariat", "King Ranch", "Platinum"], "F-350": ["XL", "XLT", "Lariat", "King Ranch", "Platinum"], "F-450": [], "F-550": [],
+    "Fiesta": ["Ambiente", "Trend", "Titanium", "ST"], "Figo": ["Ambiente", "Trend", "Titanium"], "Flex": ["SE", "SEL", "Limited"], "Focus": ["Ambiente", "Trend", "Titanium", "ST", "RS"],
+    "Fusion": ["S", "SE", "SEL", "Titanium", "Sport"], "GT": [], "Mustang": ["EcoBoost", "V6", "GT", "GT Premium", "Mach 1", "Bullitt", "Dark Horse", "Shelby GT350", "Shelby GT500"], "Mustang Mach-E": [],
+    "Police Interceptor": [], "Ranger": ["XL", "XLS", "XLT", "Wildtrak", "Raptor"], "Taurus": ["SE", "SEL", "Limited", "SHO", "Trend", "Titanium"], "Territory": ["Ambiente", "Trend", "Titanium"],
+    "Tourneo": [], "Transit": []
+  },
+  "GAC": {"Emkoo": [], "Empow": [], "GS3": [], "GS4": [], "GS5": [], "GS8": [], "GA4": [], "GA6": [], "GA8": [], "GN6": [], "GN8": [], "M8": []},
+  "Geely": {"Azkarra": [], "Coolray": [], "Emgrand": [], "Emgrand X7": ["Sport"], "GC6": [], "Monjaro": [], "Okavango": [], "Starray": [], "Tugella": []},
+  "Genesis": {"G70": [], "G80": [], "G90": [], "GV60": [], "GV70": [], "GV80": []},
+  "GMC": {
+    "Acadia": ["SLE", "SLT", "AT4", "Denali"], "Canyon": ["Elevation", "AT4", "Denali", "AT4X"], "Envoy": [], "Jimmy": [], "Savana": [],
+    "Sierra": ["Base", "SLE", "Elevation", "SLT", "AT4", "AT4X", "Denali", "Denali Ultimate"], "Sierra 2500HD": ["SLE", "SLT", "AT4", "Denali"], "Sierra 3500HD": ["SLE", "SLT", "AT4", "Denali"],
+    "Suburban": [], "Terrain": ["SLE", "SLT", "AT4", "Denali"], "Yukon": ["SLE", "SLT", "AT4", "Denali", "Denali Ultimate"], "Yukon XL": ["SLE", "SLT", "AT4", "Denali"], "Hummer EV": []
+  },
+  "Great Wall": {"Poer": [], "Wingle": []},
+  "Haval": {"Dargo": [], "H2": [], "H6": [], "H9": [], "Jolion": []},
+  "Honda": {
+    "Accord": ["LX", "EX", "EX-L", "Sport", "Touring"], "City": ["DX", "LX", "EX"], "Civic": ["DX", "LX", "EX", "EX-L", "Sport", "RS", "Si", "Type R", "Touring"], "CR-V": ["LX", "EX", "EX-L", "Touring"],
+    "HR-V": ["DX", "LX", "EX"], "Jazz": [], "Odyssey": ["LX", "EX", "EX-L", "Touring"], "Pilot": ["LX", "EX", "EX-L", "Touring", "Elite"], "Crosstour": [], "S2000": [], "ZR-V": [], "e:N1": []
+  },
+  "Hongqi": {"H5": [], "H9": [], "HS5": [], "HS7": [], "E-HS9": []},
+  "Hummer": {"H1": [], "H2": [], "H3": []},
+  "Hyundai": {
+    "Accent": ["GL", "GLS"], "Azera": ["GL", "GLS", "Limited"], "Creta": ["GL", "GLS"], "Elantra": ["GL", "GLS", "Limited", "N", "N Line"], "Genesis": ["Coupe", "Sedan"],
+    "Grand i10": [], "H1": [], "i10": [], "i20": [], "i30": [], "i40": [], "Ioniq": [], "Ioniq 5": [], "Ioniq 6": [], "Kona": ["GL", "GLS", "N Line"], "Palisade": ["GL", "GLS", "Limited", "Calligraphy"],
+    "Santa Fe": ["GL", "GLS", "Limited", "Calligraphy"], "Sonata": ["GL", "GLS", "Limited", "N Line"], "Staria": [], "Tucson": ["GL", "GLS", "Limited", "N Line"], "Veloster": ["Turbo", "N"],
+    "Venue": [], "Veracruz": [], "Centennial": [], "Coupe": [], "Santa Cruz": []
+  },
+  "Infiniti": {
+    "EX35": [], "EX37": [], "FX35": [], "FX37": [], "FX45": [], "FX50": ["S"], "G25": [], "G35": [], "G37": ["S", "Coupe", "Convertible"], "JX35": [], "M35": [], "M37": [], "M45": [], "M56": [],
+    "Q30": ["S"], "Q50": ["S", "Luxe", "Sport", "Red Sport", "Hybrid"], "Q60": ["S", "Luxe", "Red Sport"], "Q70": ["Luxury", "Sport"], "QX30": [], "QX4": [], "QX50": ["Pure", "Luxe", "Essential", "Sensory", "Autograph"],
+    "QX55": ["Luxe", "Essential", "Sensory"], "QX56": [], "QX60": ["Pure", "Luxe", "Sensory", "Autograph"], "QX70": ["S", "Luxury", "Limited"], "QX80": ["Luxe", "Luxe Sensory", "Luxe ProActive", "Limited", "Sensory", "Autograph"]
+  },
+  "Isuzu": {"D-Max": ["LS", "V-Cross"], "MU-X": [], "NPR": []},
+  "JAC": {"J7": [], "JS3": [], "JS4": [], "JS6": [], "JS8": [], "S3": [], "T8": []},
+  "Jaguar": {"E-Pace": [], "F-Pace": ["Pure", "Prestige", "R-Sport", "S", "SVR"], "F-Type": ["S", "R", "SVR", "P300", "P450"], "I-Pace": [], "S-Type": [], "X-Type": [], "XE": ["Pure", "Prestige", "R-Sport", "S"],
+    "XF": ["Luxury", "Premium Luxury", "R-Sport", "S", "R"], "XJ": ["Luxury", "Premium Luxury", "Portfolio", "Supersport", "R"], "XJL": ["Luxury", "Portfolio", "Supersport"], "XK": ["R"], "Vanden Plas": []},
+  "Jeep": {
+    "Cherokee": ["Sport", "Longitude", "Limited", "Trailhawk", "SRT"], "Commander": [], "Compass": ["Sport", "Longitude", "Limited", "Trailhawk"], "Gladiator": ["Sport", "Overland", "Rubicon", "Mojave", "Sand Runner"],
+    "Grand Cherokee": ["Laredo", "Limited", "Overland", "Summit", "Trailhawk", "SRT", "Trackhawk"], "Grand Cherokee L": ["Laredo", "Limited", "Overland", "Summit"], "Grand Wagoneer": [], "Wagoneer": [],
+    "Liberty": [], "Patriot": [], "Renegade": [], "Wrangler": ["Sport", "Sport S", "Sahara", "Rubicon", "Rubicon 392", "Unlimited", "Unlimited Sahara", "Unlimited Rubicon", "Willys"]
+  },
+  "Jetour": {"Dashing": [], "T1": [], "T2": [], "X50": [], "X70": ["Plus", "S"], "X70 Plus": [], "X90": ["Plus"], "X95": []},
+  "Kaiyi": {"E5": [], "X3": ["Pro"], "X7": []},
+  "Kia": {
+    "Cadenza": [], "Carens": [], "Carnival": ["L", "LX", "EX", "GT-Line"], "Cerato": ["L", "LX", "EX", "GT", "GT-Line"], "EV6": [], "EV9": [], "Forte": ["LX", "EX", "GT"], "K3": [], "K5": ["LX", "EX", "GT-Line", "GT"],
+    "K8": [], "K900": [], "Mohave": [], "Opirus": [], "Optima": ["LX", "EX", "SX", "GT"], "Pegas": [], "Picanto": [], "Quoris": [], "Rio": ["LX", "EX"], "Seltos": ["LX", "EX", "GT-Line"], "Sonet": [],
+    "Sorento": ["LX", "EX", "SX", "GT-Line"], "Soul": [], "Sportage": ["LX", "EX", "SX", "GT-Line"], "Stinger": ["GT", "GT-Line"], "Telluride": ["LX", "EX", "SX"]
+  },
+  "Lamborghini": {"Aventador": ["LP 700-4", "S", "SV", "SVJ"], "Gallardo": [], "Huracan": ["LP 580-2", "LP 610-4", "Evo", "Performante", "STO", "Tecnica"], "Murcielago": [], "Revuelto": [], "Urus": ["S", "Performante"]},
+  "Land Rover": {"Defender": ["90", "110", "130", "S", "SE", "HSE", "X", "V8"], "Discovery": ["S", "SE", "HSE", "HSE Luxury"], "Discovery Sport": ["S", "SE", "HSE"], "Freelander": [], "LR2": [], "LR3": ["SE", "HSE"], "LR4": ["SE", "HSE", "HSE Lux"]},
+  "Lexus": {
+    "CT": ["200h"], "ES": ["250", "300h", "350"], "GS": ["250", "300", "350", "430", "450h", "460"], "GS F": [], "GX": ["460", "470", "550"], "IS": ["200", "200t", "250", "300", "350", "500"], "IS F": [],
+    "LC": ["500", "500h"], "LS": ["400", "430", "460", "460 L", "500", "500h", "600h L"], "LX": ["470", "570", "570 S", "600"], "NX": ["200t", "250", "300", "300h", "350", "350h"],
+    "RC": ["200t", "300", "350"], "RC F": [], "RX": ["300", "330", "350", "350h", "450h", "500h"], "SC": ["430"], "UX": ["200", "250h"], "LM": []
+  },
+  "Lincoln": {"Aviator": [], "Continental": [], "Corsair": [], "MKC": [], "MKS": [], "MKT": [], "MKX": [], "MKZ": [], "Nautilus": [], "Navigator": ["Reserve", "Presidential", "Black Label", "L"], "Town Car": []},
+  "Lotus": {"Eletre": [], "Elise": [], "Emira": [], "Evora": ["400", "GT"], "Exige": []},
+  "Mahindra": {"Scorpio": [], "Thar": [], "XUV500": [], "XUV700": []},
+  "Maserati": {"Ghibli": ["S", "S Q4", "GranLusso", "GranSport", "Trofeo"], "GranCabrio": [], "GranTurismo": ["S", "Sport", "MC"], "Grecale": [], "Levante": ["S", "GranLusso", "GranSport", "Trofeo"], "MC20": [], "Quattroporte": ["S", "GTS", "Trofeo"]},
+  "Maxus": {"D60": [], "D90": [], "G10": [], "G50": [], "T60": [], "V80": []},
+  "Maybach": {"57": ["S"], "62": ["S"]},
+  "Mazda": {"2": [], "3": [], "6": [], "BT-50": [], "CX-3": [], "CX-30": [], "CX-5": [], "CX-60": [], "CX-7": [], "CX-9": [], "CX-90": [], "MX-5": [], "RX-8": []},
+  "McLaren": {"540C": [], "570S": [], "600LT": [], "650S": [], "720S": [], "765LT": [], "Artura": [], "GT": [], "MP4-12C": []},
+  "Mercedes": {
+    "A-Class": ["A 180", "A 200", "A 220", "A 250", "A 35 AMG", "A 45 AMG", "A 45 S AMG"], "B-Class": ["B 180", "B 200", "B 250"],
+    "C-Class": ["C 180", "C 200", "C 250", "C 300", "C 350", "C 43 AMG", "C 63 AMG", "C 63 S AMG"], "CL": ["500", "550", "600", "63 AMG", "65 AMG"],
+    "CLA": ["200", "250", "35 AMG", "45 AMG", "45 S AMG"], "CLE": ["200", "300", "450", "53 AMG"], "CLK": ["200", "320", "350", "500"],
+    "CLS": ["350", "400", "450", "500", "53 AMG", "55 AMG", "63 AMG"],
+    "E-Class": ["E 200", "E 240", "E 250", "E 300", "E 350", "E 400", "E 43 AMG", "E 450", "E 500", "E 53 AMG", "E 55 AMG", "E 63 AMG", "E 63 S AMG"],
+    "G-Class": ["G 350", "G 400", "G 500", "G 55 AMG", "G 63 AMG", "G 65 AMG"], "GL": ["450", "500", "550", "63 AMG"], "GLA": ["200", "250", "35 AMG", "45 AMG"],
+    "GLB": ["200", "250", "35 AMG"], "GLC": ["200", "250", "300", "43 AMG", "63 AMG"], "GLK": ["250", "300", "350"],
+    "GLE": ["300", "350", "400", "43 AMG", "450", "53 AMG", "63 AMG", "63 S AMG"], "GLS": ["400", "450", "500", "580", "600 Maybach", "63 AMG"],
+    "ML": ["350", "400", "500", "63 AMG"], "S-Class": ["S 300", "S 320", "S 350", "S 400", "S 450", "S 500", "S 550", "S 560", "S 580", "S 600", "S 63 AMG", "S 65 AMG"],
+    "SL": ["350", "400", "500", "550", "55 AMG", "63 AMG", "65 AMG"], "SLC": ["200", "300", "43 AMG"], "SLK": ["200", "250", "350", "55 AMG"],
+    "SLS AMG": [], "AMG GT": ["S", "C", "R", "43", "53", "63", "63 S", "Black Series"], "V-Class": ["V 250", "V 300"], "Viano": [], "Vito": ["Tourer"], "Sprinter": [], "X-Class": [],
+    "EQA": [], "EQB": [], "EQC": [], "EQE": [], "EQS": []
+  },
+  "MG": {"3": [], "5": [], "6": [], "7": [], "360": [], "GS": [], "GT": [], "HS": [], "One": [], "RX5": [], "RX8": [], "T60": [], "ZS": [], "Whale": []},
+  "Mini": {"Cooper": ["S", "JCW", "Countryman", "S Countryman", "Clubman", "Convertible", "Paceman"], "Countryman": ["S", "JCW"], "Clubman": ["S", "JCW"], "Paceman": []},
+  "Mitsubishi": {
+    "ASX": ["GLX", "GLS"], "Attrage": ["GLX", "GLS"], "Eclipse": [], "Eclipse Cross": ["GLX", "GLS"], "Galant": [], "L200": ["GL", "GLX", "GLS", "Sportero"], "Lancer": ["GLX", "GLS", "EX", "Evolution"],
+    "Lancer EX": ["GLX", "GLS"], "Mirage": ["GLX", "GLS"], "Montero": [], "Montero Sport": ["GLX", "GLS"], "Outlander": ["GLX", "GLS", "Enjoy", "Signature"], "Pajero": ["GLX", "GLS", "Signature"],
+    "Pajero Sport": ["GLX", "GLS"], "Xpander": ["GLX", "GLS", "Cross"]
+  },
+  "Nissan": {
+    "350Z": [], "370Z": ["Touring", "Sport", "Nismo"], "Altima": ["S", "SV", "SL", "SR"], "Armada": ["SV", "SL", "Platinum"], "Civilian": [], "Cube": [], "Frontier": [], "GT-R": ["Premium", "Track Edition", "Nismo"],
+    "Juke": ["S", "SV", "SL", "Nismo"], "Kicks": ["S", "SV", "SL"], "Leaf": [], "Magnite": [], "Maxima": ["S", "SV", "SL", "SR", "Platinum"], "Micra": ["S", "SV", "SL"], "Murano": ["S", "SV", "SL", "Platinum"],
+    "Navara": ["XE", "SE", "LE", "PRO-4X"], "Pathfinder": ["S", "SV", "SL", "Platinum"], "Patrol": ["XE", "SE", "SE Titanium", "SE Platinum", "LE", "LE Titanium", "LE Platinum", "Titanium", "Platinum", "Nismo"],
+    "Patrol Pickup": [], "Patrol Safari": ["SGL", "Super Safari", "Falcon", "Gazelle", "Gazelle X"], "Qashqai": ["S", "SV", "SL"], "Quest": [], "Rogue": ["S", "SV", "SL"], "Sentra": ["S", "SV", "SL", "SR", "1.6", "1.8"],
+    "Sunny": ["S", "SV", "SL", "1.5", "1.6"], "Tiida": ["S", "SV", "SL", "1.6", "1.8"], "Titan": ["S", "SV", "PRO-4X", "Platinum Reserve"], "Urvan": ["NV350"], "Versa": ["S", "SV", "SL"],
+    "X-Trail": ["S", "SV", "SL"], "Xterra": ["S", "SE", "Off-Road", "Titanium", "Platinum"], "Z": ["Sport", "Performance", "Nismo"]
+  },
+  "Opel": {"Astra": ["GTC", "OPC"], "Corsa": [], "Crossland": [], "Grandland": [], "Insignia": ["OPC"], "Mokka": [], "Zafira": []},
+  "Peugeot": {"2008": [], "208": [], "3008": [], "301": [], "307": [], "308": [], "408": [], "5008": [], "508": [], "Boxer": [], "Expert": [], "Partner": [], "RCZ": []},
+  "Porsche": {
+    "718 Boxster": ["S", "GTS", "Spyder"], "718 Cayman": ["S", "GTS", "GT4"], "911": ["Carrera", "Carrera S", "Carrera 4", "Carrera 4S", "Carrera GTS", "Targa 4", "Targa 4S", "Turbo", "Turbo S", "GT3", "GT3 RS", "GT2 RS"],
+    "Boxster": ["S", "GTS", "Spyder"], "Cayenne": ["S", "GTS", "Turbo", "Turbo S", "E-Hybrid", "Coupe", "Platinum Edition"], "Cayman": ["S", "GTS", "GT4"], "Macan": ["S", "T", "GTS", "Turbo"],
+    "Panamera": ["4", "4S", "S", "GTS", "Turbo", "Turbo S", "E-Hybrid"], "Taycan": ["4S", "GTS", "Turbo", "Turbo S"]
+  },
+  "RAM": {"1500": ["Tradesman", "Big Horn", "Laramie", "Rebel", "Limited", "Longhorn", "TRX"], "2500": ["Tradesman", "Big Horn", "Laramie", "Power Wagon", "Limited"], "3500": []},
+  "Range Rover": {
+    "Vogue": ["SE", "HSE", "Supercharged", "Autobiography", "SV Autobiography", "SV"], "Sport": ["S", "SE", "HSE", "HSE Dynamic", "Supercharged", "Autobiography", "SVR", "First Edition"],
+    "Velar": ["S", "SE", "HSE", "R-Dynamic", "First Edition"], "Evoque": ["Pure", "SE", "HSE", "Dynamic", "R-Dynamic", "Autobiography"], "Classic": []
+  },
+  "Renault": {"Captur": [], "Dokker": [], "Duster": ["PE", "SE", "LE"], "Fluence": [], "Koleos": ["PE", "SE", "LE"], "Logan": [], "Megane": ["GT", "RS"], "Safrane": [], "Sandero": [], "Symbol": [], "Talisman": []},
+  "Rolls Royce": {"Cullinan": ["Black Badge"], "Dawn": ["Black Badge"], "Ghost": ["Black Badge", "Extended"], "Phantom": ["Extended", "Coupe", "Drophead"], "Spectre": [], "Wraith": ["Black Badge"]},
+  "Seat": {"Ateca": [], "Ibiza": [], "Leon": ["FR", "Cupra"], "Tarraco": []},
+  "Skoda": {"Fabia": [], "Karoq": [], "Kodiaq": [], "Octavia": ["RS"], "Rapid": [], "Superb": []},
+  "Subaru": {"BRZ": [], "Forester": [], "Impreza": [], "Legacy": [], "Outback": [], "WRX": ["STI"], "XV": []},
+  "Suzuki": {"Alto": [], "APV": [], "Baleno": ["GL", "GLX"], "Celerio": [], "Ciaz": ["GL", "GLX"], "Dzire": ["GL", "GLX"], "Ertiga": ["GL", "GLX"], "Fronx": [], "Grand Vitara": ["GL", "GLX"], "Jimny": ["GL", "GLX"], "Kizashi": [], "Swift": ["GL", "GLX", "Sport"], "SX4": [], "Vitara": ["GL", "GLX"]},
+  "Tesla": {"Model 3": ["Standard Range", "Long Range", "Performance"], "Model S": ["Long Range", "Plaid"], "Model X": ["Long Range", "Plaid"], "Model Y": ["Standard Range", "Long Range", "Performance"], "Cybertruck": []},
+  "Toyota": {
+    "4Runner": ["SR5", "TRD Off-Road", "TRD Pro", "Limited"], "86": [], "Aurion": [], "Avalon": ["XL", "XLE", "Touring", "Limited"], "Avanza": [], "C-HR": [], "Camry": ["S", "LE", "SE", "SE+", "XLE", "GLE", "Grande", "Sport", "V6"],
+    "Century": [], "Coaster": [], "Corolla": ["XLI", "GLI", "SE", "SE+", "Limited"], "Corolla Cross": [], "Crown": [], "FJ Cruiser": ["GXR", "VXR", "Extreme", "Final Edition"],
+    "Fortuner": ["EXR", "GXR", "VXR", "TRD"], "GR86": [], "Granvia": [], "Hiace": ["GL", "GLS", "High Roof"], "Highlander": ["LE", "XLE", "GLE", "Limited", "VXR"], "Hilux": ["GL", "GLX", "SR5", "TRD", "Adventure", "GR Sport"],
+    "Innova": [], "Land Cruiser": ["EXR", "GXR", "VXR", "GR Sport", "VX", "GX"], "Land Cruiser 70": [], "Land Cruiser Pickup": [], "Lite Ace": [], "Prado": ["TX", "TXL", "EXR", "GXR", "VXR", "VX"],
+    "Previa": ["S", "SE", "Limited"], "Prius": [], "Raize": [], "RAV4": ["EX", "EXR", "GX", "GXR", "VX", "VXR", "Adventure"], "Rush": ["E", "EX", "G", "GX"], "Sequoia": ["SR5", "Limited", "Platinum", "TRD Pro", "Capstone"],
+    "Sienna": ["LE", "XLE", "Limited"], "Solara": [], "Supra": ["2.0", "3.0", "GR"], "Tacoma": ["SR5", "TRD Sport", "TRD Off-Road", "TRD Pro", "Limited"], "Tundra": ["SR", "SR5", "Limited", "Platinum", "1794 Edition", "TRD Pro", "Capstone"],
+    "Urban Cruiser": [], "Veloz": [], "Venza": [], "Yaris": ["E", "SE", "S", "Y"], "Zelas": []
+  },
+  "Volvo": {"C30": [], "C40": [], "C70": [], "S40": [], "S60": ["T4", "T5", "T6"], "S80": [], "S90": ["T5", "T6"], "V40": ["T4", "T5"], "V60": [], "XC40": ["T4", "T5"], "XC60": ["T5", "T6", "T8"], "XC70": [], "XC90": ["T5", "T6", "T8"]},
+  "VW": {
+    "Amarok": [], "Arteon": ["R-Line"], "Beetle": [], "CC": [], "Caddy": [], "Eos": [], "Golf": ["TSI", "GTI", "R", "R-Line"], "ID.4": [], "Jetta": ["S", "SE", "SEL", "GLI"], "Passat": ["S", "SE", "SEL", "R-Line"], "Passat CC": [],
+    "Polo": [], "Scirocco": ["R"], "T-Roc": [], "Teramont": ["S", "SE", "SEL", "R-Line"], "Tiguan": ["S", "SE", "SEL", "R-Line"], "Touareg": ["S", "SE", "SEL", "R-Line"], "Transporter": [], "Multivan": []
+  }
+}
